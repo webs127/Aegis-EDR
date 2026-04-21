@@ -1,0 +1,288 @@
+[
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T07:10:12Z",
+    "Device Name": "DESKTOP-AX91",
+    "Event Type": "Login Success",
+    "Action Taken": "Allowed"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T07:18:44Z",
+    "Device Name": "MACBOOK-PRO-01",
+    "Event Type": "Suspicious Login",
+    "Action Taken": "Monitored"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T07:27:09Z",
+    "Device Name": "LINUX-SERVER-22",
+    "Event Type": "Malware Detected",
+    "Action Taken": "Quarantined"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T07:35:21Z",
+    "Device Name": "PIXEL-6",
+    "Event Type": "App Installed",
+    "Action Taken": "Allowed"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T07:43:56Z",
+    "Device Name": "DESKTOP-QW12",
+    "Event Type": "Unauthorized Access",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T07:52:18Z",
+    "Device Name": "IPHONE-14",
+    "Event Type": "Configuration Change",
+    "Action Taken": "Reviewed"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T08:01:40Z",
+    "Device Name": "MAC-MINI-07",
+    "Event Type": "System Update",
+    "Action Taken": "Completed"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T08:10:05Z",
+    "Device Name": "UBUNTU-VM-03",
+    "Event Type": "Privilege Escalation",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T08:18:37Z",
+    "Device Name": "GALAXY-S22",
+    "Event Type": "VPN Disabled",
+    "Action Taken": "Warned"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T08:27:14Z",
+    "Device Name": "IPAD-AIR",
+    "Event Type": "Screen Lock",
+    "Action Taken": "Logged"
+  },
+
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T08:35:59Z",
+    "Device Name": "DESKTOP-ZX44",
+    "Event Type": "Ransomware Activity",
+    "Action Taken": "Isolated"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T08:44:31Z",
+    "Device Name": "MACBOOK-AIR-M2",
+    "Event Type": "Firewall Disabled",
+    "Action Taken": "Alerted"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T08:53:08Z",
+    "Device Name": "ONEPLUS-11",
+    "Event Type": "WiFi Connected",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T09:01:46Z",
+    "Device Name": "KALI-LINUX-01",
+    "Event Type": "Penetration Tool Detected",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T09:10:24Z",
+    "Device Name": "IPHONE-13-PRO",
+    "Event Type": "Policy Violation",
+    "Action Taken": "Reviewed"
+  },
+
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T09:18:52Z",
+    "Device Name": "IMAC-2023",
+    "Event Type": "USB Connected",
+    "Action Taken": "Allowed"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T09:27:33Z",
+    "Device Name": "FEDORA-DEV",
+    "Event Type": "Root Access Attempt",
+    "Action Taken": "Denied"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T09:36:19Z",
+    "Device Name": "REALME-10",
+    "Event Type": "Unknown App Installed",
+    "Action Taken": "Scanned"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T09:44:58Z",
+    "Device Name": "IPHONE-SE",
+    "Event Type": "Location Change",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T09:53:40Z",
+    "Device Name": "DESKTOP-KL88",
+    "Event Type": "Brute Force Attempt",
+    "Action Taken": "Blocked"
+  },
+
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T10:02:21Z",
+    "Device Name": "MAC-STUDIO",
+    "Event Type": "Certificate Expired",
+    "Action Taken": "Warned"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T10:11:07Z",
+    "Device Name": "XIAOMI-MI11",
+    "Event Type": "Bluetooth Enabled",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T10:19:55Z",
+    "Device Name": "DEBIAN-SRV-9",
+    "Event Type": "Data Exfiltration Attempt",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T10:28:43Z",
+    "Device Name": "DESKTOP-MN55",
+    "Event Type": "Antivirus Disabled",
+    "Action Taken": "Alerted"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T10:37:30Z",
+    "Device Name": "IPHONE-12",
+    "Event Type": "Screen Unlock",
+    "Action Taken": "Logged"
+  },
+
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T10:46:18Z",
+    "Device Name": "WINDOWS-LT-77",
+    "Event Type": "Keylogger Detected",
+    "Action Taken": "Removed"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T10:55:02Z",
+    "Device Name": "MACBOOK-DEV",
+    "Event Type": "Admin Login",
+    "Action Taken": "Reviewed"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T11:03:49Z",
+    "Device Name": "OPPO-A98",
+    "Event Type": "Power Connected",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T11:12:36Z",
+    "Device Name": "LINUX-BACKUP-01",
+    "Event Type": "Unauthorized Script Execution",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T11:21:25Z",
+    "Device Name": "IPHONE-15",
+    "Event Type": "Profile Installed",
+    "Action Taken": "Reviewed"
+  },
+
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T11:30:11Z",
+    "Device Name": "MACBOOK-AIR-13",
+    "Event Type": "User Logout",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T11:38:58Z",
+    "Device Name": "DESKTOP-GAMING-1",
+    "Event Type": "Crypto Miner Detected",
+    "Action Taken": "Terminated"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T11:47:42Z",
+    "Device Name": "SURFACE-PRO-8",
+    "Event Type": "Disk Encryption Disabled",
+    "Action Taken": "Alerted"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T11:56:29Z",
+    "Device Name": "GALAXY-TAB-S8",
+    "Event Type": "App Update",
+    "Action Taken": "Completed"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T12:05:17Z",
+    "Device Name": "VM-WINDOWS-10",
+    "Event Type": "Suspicious PowerShell",
+    "Action Taken": "Blocked"
+  },
+
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T12:14:04Z",
+    "Device Name": "MACBOOK-QA",
+    "Event Type": "Test Policy Violation",
+    "Action Taken": "Reviewed"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T12:22:51Z",
+    "Device Name": "ANDROID-TEST-01",
+    "Event Type": "Device Reboot",
+    "Action Taken": "Logged"
+  },
+  {
+    "Severity": "High",
+    "Timestamp": "2026-01-12T12:31:38Z",
+    "Device Name": "SERVER-EDGE-04",
+    "Event Type": "Unauthorized Port Scan",
+    "Action Taken": "Blocked"
+  },
+  {
+    "Severity": "Medium",
+    "Timestamp": "2026-01-12T12:40:26Z",
+    "Device Name": "LAPTOP-HR-02",
+    "Event Type": "Password Policy Violation",
+    "Action Taken": "Warned"
+  },
+  {
+    "Severity": "Low",
+    "Timestamp": "2026-01-12T12:49:13Z",
+    "Device Name": "IPAD-PRO-11",
+    "Event Type": "Screen Rotation",
+    "Action Taken": "Logged"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "deviceName": "DESKTOP-AX91",
+    "userEmail": "john.doe@example.com",
+    "platform": "Windows",
+    "riskscore": 12,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "MACBOOK-PRO-01",
+    "userEmail": "sarah.connor@example.com",
+    "platform": "macOS",
+    "riskscore": 28,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "LINUX-SERVER-22",
+    "userEmail": "admin@company.com",
+    "platform": "Linux",
+    "riskscore": 65,
+    "endpointStatus": "compromised"
+  },
+  {
+    "deviceName": "PIXEL-6",
+    "userEmail": "mike.anderson@example.com",
+    "platform": "Android",
+    "riskscore": 18,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "IPHONE-14",
+    "userEmail": "linda.brown@example.com",
+    "platform": "iOS",
+    "riskscore": 34,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "DESKTOP-QW12",
+    "userEmail": "daniel.lee@example.com",
+    "platform": "Windows",
+    "riskscore": 71,
+    "endpointStatus": "compromised"
+  },
+  {
+    "deviceName": "MAC-MINI-07",
+    "userEmail": "amy.wilson@example.com",
+    "platform": "macOS",
+    "riskscore": 9,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "UBUNTU-VM-03",
+    "userEmail": "dev.ops@example.com",
+    "platform": "Linux",
+    "riskscore": 41,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "GALAXY-S22",
+    "userEmail": "chris.evans@example.com",
+    "platform": "Android",
+    "riskscore": 22,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "IPAD-AIR",
+    "userEmail": "emily.clark@example.com",
+    "platform": "iOS",
+    "riskscore": 55,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "DESKTOP-ZX44",
+    "userEmail": "peter.parker@example.com",
+    "platform": "Windows",
+    "riskscore": 88,
+    "endpointStatus": "compromised"
+  },
+  {
+    "deviceName": "MACBOOK-AIR-M2",
+    "userEmail": "bruce.wayne@example.com",
+    "platform": "macOS",
+    "riskscore": 14,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "DEBIAN-SRV-9",
+    "userEmail": "root@infra.com",
+    "platform": "Linux",
+    "riskscore": 76,
+    "endpointStatus": "compromised"
+  },
+  {
+    "deviceName": "ONEPLUS-11",
+    "userEmail": "oliver.king@example.com",
+    "platform": "Android",
+    "riskscore": 19,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "IPHONE-13-PRO",
+    "userEmail": "nancy.hall@example.com",
+    "platform": "iOS",
+    "riskscore": 60,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "DESKTOP-MN55",
+    "userEmail": "kevin.scott@example.com",
+    "platform": "Windows",
+    "riskscore": 33,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "IMAC-2023",
+    "userEmail": "rachel.green@example.com",
+    "platform": "macOS",
+    "riskscore": 7,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "KALI-LINUX-01",
+    "userEmail": "security@lab.com",
+    "platform": "Linux",
+    "riskscore": 92,
+    "endpointStatus": "compromised"
+  },
+  {
+    "deviceName": "XIAOMI-MI11",
+    "userEmail": "victor.chen@example.com",
+    "platform": "Android",
+    "riskscore": 25,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "IPHONE-SE",
+    "userEmail": "harry.white@example.com",
+    "platform": "iOS",
+    "riskscore": 48,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "DESKTOP-KL88",
+    "userEmail": "steve.jobs@example.com",
+    "platform": "Windows",
+    "riskscore": 15,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "MAC-STUDIO",
+    "userEmail": "tim.cook@example.com",
+    "platform": "macOS",
+    "riskscore": 21,
+    "endpointStatus": "secure"
+  },
+  {
+    "deviceName": "FEDORA-DEV",
+    "userEmail": "dev.user@example.com",
+    "platform": "Linux",
+    "riskscore": 39,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "REALME-10",
+    "userEmail": "alex.turner@example.com",
+    "platform": "Android",
+    "riskscore": 58,
+    "endpointStatus": "at_risk"
+  },
+  {
+    "deviceName": "IPHONE-12",
+    "userEmail": "monica.geller@example.com",
+    "platform": "iOS",
+    "riskscore": 11,
+    "endpointStatus": "secure"
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "headers": [
+    "Policy Name",
+    "Scope",
+    "Enforcement Mode",
+    "Last Updated",
+    "Status",
+    "Actions"
+  ],
+  "data": [
+    {
+      "policyName": {
+        "name": "Global Baseline Security",
+        "description": "Minimum requirements for all endpoints"
+      },
+      "scope": "All Devices",
+      "enforcementMode": "Block & Alert",
+      "lastUpdated": "Oct 12, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Finance Department Strict",
+        "description": "Enhanced monitoring for payment terminals"
+      },
+      "scope": "Group: Finance",
+      "enforcementMode": "Strict Block",
+      "lastUpdated": "2 days ago",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Remote Dev Laptops",
+        "description": "Allows non-standard software with monitoring"
+      },
+      "scope": "Tag: Remote-Dev",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "Sept 28, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Android Fleet Default",
+        "description": "App whitelisting and location tracking"
+      },
+      "scope": "OS: Android",
+      "enforcementMode": "Standard",
+      "lastUpdated": "Aug 15, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Legacy Windows 7 Rules",
+        "description": "Deprecated ruleset for old machines"
+      },
+      "scope": "Custom Scope",
+      "enforcementMode": "Suspended",
+      "lastUpdated": "Jan 10, 2024",
+      "status": false,
+      "actions": ["toggle"]
+    },
+
+    {
+      "policyName": {
+        "name": "HR Workstations Policy",
+        "description": "Data loss prevention for HR systems"
+      },
+      "scope": "Group: HR",
+      "enforcementMode": "Block & Alert",
+      "lastUpdated": "Oct 01, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Executive Devices",
+        "description": "High-security enforcement for executives"
+      },
+      "scope": "Group: Executives",
+      "enforcementMode": "Strict Block",
+      "lastUpdated": "3 days ago",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "BYOD Standard",
+        "description": "Baseline controls for personal devices"
+      },
+      "scope": "Tag: BYOD",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "Sept 20, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Linux Server Hardening",
+        "description": "Advanced security for production servers"
+      },
+      "scope": "OS: Linux",
+      "enforcementMode": "Strict Block",
+      "lastUpdated": "Aug 02, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "MacOS Developer Policy",
+        "description": "Developer-friendly rules with auditing"
+      },
+      "scope": "OS: macOS",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "Jul 18, 2024",
+      "status": true,
+      "actions": []
+    },
+
+    {
+      "policyName": {
+        "name": "Sales Team Mobile",
+        "description": "Location and app control for sales phones"
+      },
+      "scope": "Group: Sales",
+      "enforcementMode": "Standard",
+      "lastUpdated": "Jun 30, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Contractor Access",
+        "description": "Limited access controls for contractors"
+      },
+      "scope": "Group: Contractors",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "May 22, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "QA Test Devices",
+        "description": "Relaxed enforcement for test environments"
+      },
+      "scope": "Tag: QA",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "Apr 14, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "IoT Device Policy",
+        "description": "Network isolation for IoT endpoints"
+      },
+      "scope": "Tag: IoT",
+      "enforcementMode": "Block & Alert",
+      "lastUpdated": "Mar 09, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Retail POS Systems",
+        "description": "Strict monitoring for point-of-sale systems"
+      },
+      "scope": "Group: Retail",
+      "enforcementMode": "Strict Block",
+      "lastUpdated": "Feb 21, 2024",
+      "status": true,
+      "actions": []
+    },
+
+    {
+      "policyName": {
+        "name": "Temporary Exception Policy",
+        "description": "Short-term exemptions for troubleshooting"
+      },
+      "scope": "Custom Scope",
+      "enforcementMode": "Monitor Only",
+      "lastUpdated": "5 days ago",
+      "status": true,
+      "actions": ["edit", "toggle"]
+    },
+    {
+      "policyName": {
+        "name": "Deprecated USB Rules",
+        "description": "Old USB control ruleset"
+      },
+      "scope": "All Devices",
+      "enforcementMode": "Suspended",
+      "lastUpdated": "Jan 03, 2024",
+      "status": false,
+      "actions": ["toggle"]
+    },
+
+    {
+      "policyName": {
+        "name": "VPN Enforcement",
+        "description": "Ensures VPN usage on untrusted networks"
+      },
+      "scope": "All Laptops",
+      "enforcementMode": "Block & Alert",
+      "lastUpdated": "Oct 05, 2024",
+      "status": true,
+      "actions": []
+    },
+    {
+      "policyName": {
+        "name": "Endpoint Firewall Policy",
+        "description": "Mandatory firewall enforcement"
+      },
+      "scope": "All Devices",
+      "enforcementMode": "Standard",
+      "lastUpdated": "Sept 11, 2024",
+      "status": true,
+      "actions": []
+    },
+
+    {
+      "policyName": {
+        "name": "Legacy Mac Devices",
+        "description": "Policies for unsupported macOS versions"
+      },
+      "scope": "OS: macOS",
+      "enforcementMode": "Suspended",
+      "lastUpdated": "Dec 18, 2023",
+      "status": false,
+      "actions": ["toggle"]
+    },
+    {
+      "policyName": {
+        "name": "High Risk Users",
+        "description": "Strict enforcement for flagged users"
+      },
+      "scope": "Custom Scope",
+      "enforcementMode": "Strict Block",
+      "lastUpdated": "1 day ago",
+      "status": true,
+      "actions": []
+    }
+  ]
+}
